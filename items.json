@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-20T11:39:47+00:00",
+  "updated": "2026-12-20T16:51:23+00:00",
   "items": [
+    {
+      "id": "3895170bd2360514",
+      "title": "NFL Inactive Report",
+      "link": "https://sports.yahoo.com/nfl/articles/nfl-inactive-report-163940131.html",
+      "source": "Yahoo Sports",
+      "feed": "Yahoo Sports",
+      "published": "2026-12-20T16:39:40+0000",
+      "summary": "NEW YORK (AP) — The National Football League inactive report.MIAMI DOLPHINS at GREEN BAY PACKERS — MIAMI: RB Ollie Gordon II, S Dante Trader Jr."
+    },
+    {
+      "id": "95888a1cb7e9ffc1",
+      "title": "Titans vs. Colts Week 15 inactives: Who's in, out?",
+      "link": "https://sports.yahoo.com/nfl/articles/titans-vs-colts-week-15-163618265.html",
+      "source": "Yahoo Sports",
+      "feed": "Yahoo Sports",
+      "published": "2026-12-20T16:36:18+0000",
+      "summary": "The Tennessee Titans and Indianapolis Colts have officially announced their inactives ahead of a Week 15 game."
+    },
+    {
+      "id": "2fc7845576034702",
+      "title": "Titans vs Indianapolis Colts inactive players, see who isn’t playing",
+      "link": "https://sports.yahoo.com/nfl/articles/titans-vs-indianapolis-colts-inactive-163418373.html",
+      "source": "Yahoo Sports",
+      "feed": "Yahoo Sports",
+      "published": "2026-12-20T16:34:18+0000",
+      "summary": "See which players are inactive for the Tennessee Titans' Week 15 game against the Indianapolis Colts on Dec. 20."
+    },
+    {
+      "id": "7ea8262226327833",
+      "title": "Titans vs Indianapolis Colts inactive players, see who isn’t playing",
+      "link": "https://sports.yahoo.com/nfl/articles/titans-vs-indianapolis-colts-inactive-163418728.html",
+      "source": "Yahoo Sports",
+      "feed": "Yahoo Sports",
+      "published": "2026-12-20T16:34:18+0000",
+      "summary": "See which players are inactive for the Tennessee Titans' Week 15 game against the Indianapolis Colts on Dec. 20."
+    },
+    {
+      "id": "46bf904ed8dcab32",
+      "title": "Colts make 7 players inactive for Week 15 game vs. Titans",
+      "link": "https://sports.yahoo.com/nfl/articles/colts-7-players-inactive-week-163347669.html",
+      "source": "Yahoo Sports",
+      "feed": "Yahoo Sports",
+      "published": "2026-12-20T16:33:47+0000",
+      "summary": "The Indianapolis Colts are making seven players inactive for Sunday's Week 15 matchup with the Tennessee Titans."
+    },
+    {
+      "id": "ead698bfdab01e61",
+      "title": "Washington Commanders vs. Atlanta Falcons inactives in NFL Week 15",
+      "link": "https://sports.yahoo.com/nfl/articles/washington-commanders-vs-atlanta-falcons-163305685.html",
+      "source": "Yahoo Sports",
+      "feed": "Yahoo Sports",
+      "published": "2026-12-20T16:33:05+0000",
+      "summary": "Who's in, who's out for Sunday's game between the Commanders and Falcons? Let's find out"
+    },
+    {
+      "id": "f3ae647ec7bc3375",
+      "title": "Colts announce 7 inactive players for Week 15 game vs. Tennessee Titans",
+      "link": "https://colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans",
+      "source": "Colts.com",
+      "feed": "Colts.com",
+      "published": "2026-12-20T16:32:30+0000",
+      "summary": "The Colts on Friday ruled out defensive end Arden Key (ankle) and tight end Drew Ogletree (knee)."
+    },
+    {
+      "id": "a121016e19ba68d2",
+      "title": "Without NFL interest, ex-Saints QB Derek Carr takes new career path",
+      "link": "https://sports.yahoo.com/high-school-sports/articles/without-nfl-interest-ex-saints-163117160.html",
+      "source": "Yahoo Sports",
+      "feed": "Yahoo Sports",
+      "published": "2026-12-20T16:31:17+0000",
+      "summary": "Without much interest from pro teams to draw him back to the NFL, former Saints QB Derek Carr decided to try his hand at coaching high school football"
+    },
+    {
+      "id": "144e5ee434318a41",
+      "title": "Where to Watch: Colts at Titans for Week 15",
+      "link": "https://stampedeblue.com/indianapolis-colts-game-information/131121/where-to-watch-colts-at-titans-for-week-15",
+      "source": "Stampede Blue",
+      "feed": "Stampede Blue",
+      "published": "2026-12-20T16:20:48+0000",
+      "summary": "The Indianapolis Colts (4-9)(-1.5) travel to ‘The Music City’ to take on their AFC South divisional rival Tennessee Titans (2-11) at 1 PM EST in Nissan Stadium. The Colts are coming off their best win of the season, after blowing out (and shutting out) the Philadelphia Eagles on the road, 27-0, but of course, lost [&#8230;]"
+    },
     {
       "id": "2e9ac5f6f3b115af",
       "title": "How to watch the Indianapolis Colts at Tennessee Titans on December 20, 2026",
@@ -9,60 +90,6 @@
       "feed": "Colts.com",
       "published": "2026-12-20T13:00:00+0000",
       "summary": "TV broadcast, radio and streaming information for Indianapolis Colts at Tennessee Titans on Sunday, December 20 at 1:00 p.m. ET (Week 15)."
-    },
-    {
-      "id": "104fd8e24c7a2ba5",
-      "title": "Cleveland Browns news: The Giants? They ain’t so bad!",
-      "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-giants-ain-113000124.html",
-      "source": "Yahoo Sports",
-      "feed": "Yahoo Sports",
-      "published": "2026-12-20T11:30:00+0000",
-      "summary": "The latest Cleveland Browns news and notes from around the NFL in the December 20 edition of the Sunday Dawg Chow."
-    },
-    {
-      "id": "50def4b4dfe4aaf0",
-      "title": "‘Definition of a class act’: NFL fans react to what Josh Allen did to Caleb Williams right after Bills vs Bears",
-      "link": "https://sports.yahoo.com/nfl/articles/definition-class-act-nfl-fans-112000727.html",
-      "source": "Yahoo Sports",
-      "feed": "Yahoo Sports",
-      "published": "2026-12-20T11:20:00+0000",
-      "summary": "All eyes were on Josh Allen and Caleb Williams when the Buffalo Bills took on the Chicago Bears in Week 15. It was a brilliant game of football on Saturday, with the Bears starting incredibly well and going up 14-0."
-    },
-    {
-      "id": "a9a3651c217f7936",
-      "title": "Cincinnati Bengals vs. Carolina Panthers: How to watch today's NFL game, plus TV channel and streaming info",
-      "link": "https://sports.yahoo.com/nfl/article/cincinnati-bengals-vs-carolina-panthers-how-to-watch-todays-nfl-game-plus-tv-channel-and-streaming-info-111500893.html",
-      "source": "Yahoo Sports",
-      "feed": "Yahoo Sports",
-      "published": "2026-12-20T11:15:00+0000",
-      "summary": "How to watch today's Bengals vs. Panthers game."
-    },
-    {
-      "id": "0aff3c1a237b9ce2",
-      "title": "Is Bucky Irving done at 24? Why the Bucs star isn't playing today",
-      "link": "https://sports.yahoo.com/nfl/articles/bucky-irving-done-24-why-110507941.html",
-      "source": "Yahoo Sports",
-      "feed": "Yahoo Sports",
-      "published": "2026-12-20T11:05:07+0000",
-      "summary": "Bucky Irving's Instagram posts about closing a chapter, a sideline blowup in Baltimore and a sore ankle have NFL's fourth-leading rusher sidelined."
-    },
-    {
-      "id": "898913c6ca31adf6",
-      "title": "Former NFL GM compares Sonny Styles to 49ers’ legend",
-      "link": "https://sports.yahoo.com/nfl/articles/former-nfl-gm-compares-sonny-110506537.html",
-      "source": "Yahoo Sports",
-      "feed": "Yahoo Sports",
-      "published": "2026-12-20T11:05:06+0000",
-      "summary": "Huge praise for Commanders rookie LB Sonny Styles."
-    },
-    {
-      "id": "1c839c258ed5dc81",
-      "title": "Where to watch Falcons vs. Commanders today: TV channel, stream info",
-      "link": "https://sports.yahoo.com/nfl/articles/where-watch-falcons-vs-commanders-110443318.html",
-      "source": "Yahoo Sports",
-      "feed": "Yahoo Sports",
-      "published": "2026-12-20T11:04:43+0000",
-      "summary": "Falcons vs. Commanders: Where to watch, listen and stream NFL Week 15 matchup"
     },
     {
       "id": "d99730c098fd44bb",
@@ -290,15 +317,6 @@
       "summary": "With the 2027 Indianapolis Colts Cheer Auditions, presented by Diamonds Direct and sponsored in part by Tyler Mason Salon & Spa, approaching, the Colts Cheerleaders have announced five alumni who will lead the upcoming winter audition prep classes."
     },
     {
-      "id": "69b2208c71f23d87",
-      "title": "The Colts had room for some of this offense all along.",
-      "link": "https://stampedeblue.com/indianapolis-colts-analysis/130920/the-colts-had-room-for-some-of-this-offense-all-along",
-      "source": "Stampede Blue",
-      "feed": "Stampede Blue",
-      "published": "2026-12-17T13:01:43+0000",
-      "summary": "Let’s not dwell on the obvious. The Colts waited too long to bench Jones, period. After watching some of the short yardage and red zone plays that were on display today, you have to wonder how they are just now appearing? Putting AR, JT, and Warren in the backfield together, should have been a package [&#8230;]"
-    },
-    {
       "id": "2cb23fe0d05f2a9d",
       "title": "Free-agent-to-be Anthony Richardson Sr.: I love it here and hopefully they appreciate me being here",
       "link": "https://fox59.com/sports/colts/free-agent-to-be-anthony-richardson-sr-i-love-it-here-and-hopefully-they-appreciate-me-being-here/",
@@ -522,24 +540,6 @@
       "feed": "Colts.com",
       "published": "2026-12-11T18:12:16+0000",
       "summary": "Neither player has practiced this week."
-    },
-    {
-      "id": "f8657104c5841ffd",
-      "title": "Colts vs. Eagles Week 14 preview: Anthony Richardson Sr., Joe Milton could create fireworks factory in Philadelphia",
-      "link": "https://colts.com/news/colts-vs-eagles-week-14-preview-anthony-richardson-sr-joe-milton-could-create-fireworks-factory-in-philadelphia",
-      "source": "Colts.com",
-      "feed": "Colts.com",
-      "published": "2026-12-11T13:59:19+0000",
-      "summary": "Both the Colts' and Eagles' starting quarterbacks on Sunday have the ability to run and throw the ball 70-plus yards in the air, which could create a compelling matchup between two teams with a combined 17 losses."
-    },
-    {
-      "id": "8e6c5aac95478a68",
-      "title": "Jonathan Taylor’s motivation as losing mounts? Playing the game he loves",
-      "link": "https://fox59.com/sports/colts/jonathan-taylors-motivation-as-losing-mounts-playing-the-game-he-loves/",
-      "source": "FOX59 / CBS4",
-      "feed": "CBS4Indy",
-      "published": "2026-12-10T21:52:04+0000",
-      "summary": "INDIANAPOLIS – Like so many of his teammates, Jonathan Taylor used the bye week to recover and re-energize. The Indianapolis Colts’ veteran running back was relatively healthy considering his 12-game workload – 209 rushing attempts and 244 total touches, both among the top 10 in the NFL – which allowed for some serious R&#38;R. “If you’re going [...]"
     }
   ],
   "links": [
